@@ -181,6 +181,8 @@
     }
     .project-content { flex: 1; min-width: 0; }
 
+    .publication { margin-bottom: 2rem; }
+
     .tag {
       display: inline-block;
       font-family: 'Helvetica Neue', Arial, sans-serif;
@@ -234,6 +236,7 @@
 
   <nav>
     <a href="#about">About</a>
+    <a href="#publications">Publications</a>
     <a href="#projects">Projects</a>
     <a href="#contact">Contact</a>
     <button class="toggle-btn" onclick="toggleTheme()">Toggle dark mode</button>
@@ -247,6 +250,36 @@
     </p>
   </section>
 
+      </section>
+
+    <section id="publications">
+    <h2>Publications</h2>
+
+    <div class="project">
+      <img src="images/AES.png" alt="AES superbox" class="project-img">
+      <div class="project-content">
+        <div class="project-meta">
+          Tim Beyne &amp; <strong>Nathaniel Hurst</strong> &middot; 2026 &middot; Submitted to ToSC (IACR Transactions on Symmetric Cryptology), 2027 Volume I &middot; Under review
+        </div>
+        <span class="project-title">Spectral Uniformity of the AES Superbox</span>
+        <p>
+          This paper uses iterative methods from numerical linear algebra to compute the top singular values of the
+          difference-distribution matrix of the AES superbox. These singular values are important parameters in recent
+          security arguments for the AES against pairwise attacks. In general, numerical methods yield approximations
+          rather than rigorous bounds on singular values. To address this, we propose an alternative iterative method
+          that yields probabilistic upper bounds and takes into account floating-point errors. For example, this method
+          shows that the third-largest singular value (called &lsquo;spectral uniformity&rsquo; at Eurocrypt 2026) is at
+          most 2<sup>&minus;12.841</sup> with probability at least 1 &minus; 2<sup>&minus;128</sup>. These results lead
+          to improved almost pairwise independence bounds for the AES with independent round keys.
+        </p>
+        <div class="project-meta">Keywords: Pairwise independence, Spectral uniformity, AES</div>
+        <div class="project-links">
+          <a href="Superbox_Paper.html">Read Paper</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  
   <section id="projects">
     <h2>Projects &amp; Research</h2>
 
